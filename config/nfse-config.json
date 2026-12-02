@@ -1,0 +1,27 @@
+{
+  "_comentario": "Padrões do onboarding (respostas do prompt inicial). Edite aqui ou refaça o onboarding pela skill emitir-nfse.",
+  "geral": {
+    "preencherIBSCBS": false,
+    "categoriaEmitente": "prestador",
+    "regimeApuracaoSN": "1",
+    "comprasGovernamentais": false,
+    "tomadorLocal": "brasil",
+    "trabalhaComIntermediarios": false
+  },
+  "servico": {
+    "municipioPadrao": "Cascavel/PR",
+    "municipiosFrequentes": ["Cascavel/PR"],
+    "codigoTributacao": "17.14.01",
+    "imunidadeISSQN": false,
+    "nbsPadrao": "113012000",
+    "nbsFrequentes": ["113012000"],
+    "descricaoPadrao": "Serviços advocatícios",
+    "semprePedirDescricao": false,
+    "usaInformacoesComplementares": false,
+    "informacoesComplementaresPadrao": null
+  },
+  "valores": {
+    "aliquotaSimplesNacional": "9,00",
+    "retencaoISSQN": false
+  }
+}
