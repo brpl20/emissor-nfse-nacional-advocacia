@@ -15,7 +15,8 @@ Regras de negócio de origem: `agents/racional-prompt-inicial/prompt-html.md` e 
 - Impressão/download da nota ainda **não** faz parte da skill (o usuário vai pedir depois).
 
 ## 1. Onboarding (só se `config/nfse-config.json` não existir, ou se o usuário pedir para reconfigurar)
-Pergunte com AskUserQuestion e grave as respostas em `config/nfse-config.json` (mesmo formato do arquivo atual):
+Pergunte com AskUserQuestion e grave as respostas em `config/nfse-config.json`, seguindo o formato de
+`config/nfse-config.example.json`. O arquivo real é pessoal e fica fora do git (`.gitignore`):
 1. "Você optou pela sistemática do IBS/CBS?" → `geral.preencherIBSCBS` (padrão Não)
 2. "Qual categoria geralmente você emite a nota fiscal?" Prestador/Fornecedor (padrão) | Tomador/Adquirente | Intermediário → `geral.categoriaEmitente`
 3. "Qual Regime de Apuração dos Tributos do Simples Nacional?" → `geral.regimeApuracaoSN`

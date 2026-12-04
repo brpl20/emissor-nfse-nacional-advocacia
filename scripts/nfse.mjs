@@ -30,7 +30,12 @@ function loadEnv() {
 }
 
 const args = parseArgs(process.argv.slice(2));
-const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/nfse-config.json'), 'utf8'));
+const configPath = path.join(ROOT, 'config/nfse-config.json');
+if (!fs.existsSync(configPath)) {
+  console.error('config/nfse-config.json não existe. Faça o onboarding da skill emitir-nfse (modelo: config/nfse-config.example.json).');
+  process.exit(2);
+}
+const config = JSON.parse(fs.readFileSync(configPath, 'utf8'));
 let lanc;
 try {
   lanc = buildLancamento(args, config);

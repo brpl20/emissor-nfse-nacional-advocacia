@@ -16,7 +16,8 @@ e **para na tela de revisão**. A automação nunca clica em "Emitir NFS-e": que
    LOGIN=<CNPJ ou CPF de acesso ao Emissor Nacional>
    PASS=<senha>
    ```
-4. Ajuste `config/nfse-config.json` com seus padrões, ou peça ao Claude Code para refazer o onboarding da skill `emitir-nfse`.
+4. Na primeira emissão, a skill `emitir-nfse` faz o onboarding e grava seus padrões em `config/nfse-config.json`
+   (pessoal, fora do git; o formato está em `config/nfse-config.example.json`).
 
 ## Uso
 Com o Claude Code: "emitir nota para o CPF X, valor 1.500,00" — a skill `emitir-nfse` pergunta o que faltar.

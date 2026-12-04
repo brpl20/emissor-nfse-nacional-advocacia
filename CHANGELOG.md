@@ -7,3 +7,7 @@
 - Skill `.claude/skills/emitir-nfse`: onboarding, coleta de dados do lançamento e execução headed.
 - Testes unitários (`npm test`) das funções de parsing/normalização.
 - README com instalação via Claude Code e uso pela CLI.
+
+### Changed
+- `config/nfse-config.json` deixa de ser versionado (está no `.gitignore`); novos usuários passam pelo onboarding. Modelo em `config/nfse-config.example.json`.
+- `scripts/nfse.mjs` avisa para fazer o onboarding quando a config não existe.

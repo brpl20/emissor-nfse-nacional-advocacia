@@ -1,5 +1,5 @@
 {
-  "_comentario": "Padrões do onboarding (respostas do prompt inicial). Edite aqui ou refaça o onboarding pela skill emitir-nfse.",
+  "_comentario": "Modelo. O onboarding da skill emitir-nfse grava as respostas em config/nfse-config.json (não versionado).",
   "geral": {
     "preencherIBSCBS": false,
     "categoriaEmitente": "prestador",
@@ -9,8 +9,8 @@
     "trabalhaComIntermediarios": false
   },
   "servico": {
-    "municipioPadrao": "Cascavel/PR",
-    "municipiosFrequentes": ["Cascavel/PR"],
+    "municipioPadrao": "Cidade/UF",
+    "municipiosFrequentes": ["Cidade/UF"],
     "codigoTributacao": "17.14.01",
     "imunidadeISSQN": false,
     "nbsPadrao": "113012000",
@@ -21,7 +21,7 @@
     "informacoesComplementaresPadrao": null
   },
   "valores": {
-    "aliquotaSimplesNacional": "9,00",
+    "aliquotaSimplesNacional": null,
     "retencaoISSQN": false
   }
 }
